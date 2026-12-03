@@ -1,4 +1,23 @@
 Package: helium-bin
+Version: 0.22.6.1-1
+Section: web
+Priority: optional
+Architecture: amd64
+Installed-Size: 418300
+Maintainer: imput <helium@imput.net>
+Description: Private, fast, and honest web browser
+ Private, fast, and honest web browser based on Chromium
+Homepage: https://github.com/imputnet/helium-linux
+Recommends: ca-certificates,xdg-utils,fonts-liberation,libvulkan1
+Depends: libc6,libgcc-s1,libglib2.0-0t64,libnspr4,libnss3,libdbus-1-3,libxcb1,libatomic1,libpcre2-8-0,libsystemd0,libxau6,libxdmcp6,libcap2,libstdc++6,fonts-noto-mono,libatk1.0-0t64,libatk-bridge2.0-0t64,libcups2t64,libexpat1,libxkbcommon0,libasound2t64,libgbm1,libx11-6,libxext6,libcairo2,libpango-1.0-0,libudev1,libxcomposite1,libxdamage1,libxfixes3,libxrandr2,libatspi2.0-0t64,libffi8,zlib1g,libmount1,libselinux1,libgssapi-krb5-2,libavahi-common3,libavahi-client3,libgnutls30t64,libdrm2,libpng16-16t64,libfontconfig1,libfreetype6,libxrender1,libxcb-render0,libxcb-shm0,libpixman-1-0,libfribidi0,libthai0,libharfbuzz0b,libxi6,libblkid1,libkrb5-3,libk5crypto3,libcom-err2,libkrb5support0,libp11-kit0,libidn2-0,libunistring5,libtasn1-6,libhogweed6t64,libnettle8t64,libgmp10,libbz2-1.0,libbrotli1,libdatrie1,libgraphite2-3,libkeyutils1
+Provides: www-browser
+Filename: pool/main/h/helium-bin/helium-bin_0.22.6.1-1_amd64.deb
+Size: 136708556
+MD5sum: b3b412dbb2b21f3268119418b9f8a702
+SHA1: efc06df032f1a11ffa3f52a8e042b26513a9d4e9
+SHA256: 712e6179719474e86b23e5d74e52d81b4bd7564500f28dd1ca24ce6f387cbebc
+
+Package: helium-bin
 Version: 0.22.5.1-1
 Section: web
 Priority: optional
@@ -73,22 +92,3 @@ Size: 136134164
 MD5sum: 7d3f45a622dbb216c4616a426357ea7c
 SHA1: bdaa0e68c0628bb50389a631ca20a12b17727f41
 SHA256: f405ded557483d4cae6080f8ecfb0653efc81a304728f4f0bd120e09e2e591f1
-
-Package: helium-bin
-Version: 0.22.1.1-1
-Section: web
-Priority: optional
-Architecture: amd64
-Installed-Size: 415323
-Maintainer: imput <helium@imput.net>
-Description: Private, fast, and honest web browser
- Private, fast, and honest web browser based on Chromium
-Homepage: https://github.com/imputnet/helium-linux
-Recommends: ca-certificates,xdg-utils,fonts-liberation,libvulkan1
-Depends: libc6,libgcc-s1,libglib2.0-0t64,libnspr4,libnss3,libxcb1,libatomic1,libpcre2-8-0,libxau6,libxdmcp6,libstdc++6,fonts-noto-mono,libatk1.0-0t64,libatk-bridge2.0-0t64,libdbus-1-3,libcups2t64,libexpat1,libxkbcommon0,libasound2t64,libgbm1,libx11-6,libxext6,libcairo2,libpango-1.0-0,libudev1,libxcomposite1,libxdamage1,libxfixes3,libxrandr2,libatspi2.0-0t64,libffi8,zlib1g,libmount1,libselinux1,libsystemd0,libgssapi-krb5-2,libavahi-common3,libavahi-client3,libgnutls30t64,libdrm2,libpng16-16t64,libfontconfig1,libfreetype6,libxrender1,libxcb-render0,libxcb-shm0,libpixman-1-0,libfribidi0,libthai0,libharfbuzz0b,libcap2,libxi6,libblkid1,libkrb5-3,libk5crypto3,libcom-err2,libkrb5support0,libp11-kit0,libidn2-0,libunistring5,libtasn1-6,libhogweed6t64,libnettle8t64,libgmp10,libbz2-1.0,libbrotli1,libdatrie1,libgraphite2-3,libkeyutils1
-Provides: www-browser
-Filename: pool/main/h/helium-bin/helium-bin_0.22.1.1-1_amd64.deb
-Size: 135298636
-MD5sum: d5ad8b1d7891ed56cacef81fac769630
-SHA1: 6c128dc11f5740f3233758f99e8cb89c23cf668e
-SHA256: 161687c8772d42fa143f9662679ccec871d68d5ba2b1144b8b6c25439f74328d

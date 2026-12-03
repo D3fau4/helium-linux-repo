@@ -1,28 +1,28 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Thu, 03 Dec 2026 06:17:23 +0000
+Date: Thu, 03 Dec 2026 12:15:15 +0000
 Description: Unofficial APT repository for Helium on Debian/Ubuntu
 Label: Helium Linux
 Origin: helium-linux-repo
 Suite: stable
 MD5Sum:
- a34ba6de0c556903e6d9107b3d19539d             7389 main/binary-amd64/Packages
- 17bdaa3c5bf29c8214de8a6ee96c67a2             1348 main/binary-amd64/Packages.gz
- c52db47a6e96b52b6667ad7d8013ec03             3209 main/binary-arm64/Packages
- f05533977ceb7f64e3b19e3a06022de6              888 main/binary-arm64/Packages.gz
+ 371c190d6e9764d7cada8b96bfb9383b             7389 main/binary-amd64/Packages
+ 5ad19ef5affbbf7f4b9bb82f9f22853f             1371 main/binary-amd64/Packages.gz
+ 6a26b555fac560d20de4e8a6f143e6ac             3209 main/binary-arm64/Packages
+ 97a12aeaca67d9f2e99c718a656914f1              887 main/binary-arm64/Packages.gz
 SHA1:
- 6465eb7b5f240c41a518b43371b92c4938f01fd4             7389 main/binary-amd64/Packages
- 5568650780d2be0161e4ee7ae458b121e5a7945a             1348 main/binary-amd64/Packages.gz
- 017886e3b4d1d17871886fcd49e66a89c11747ea             3209 main/binary-arm64/Packages
- a0eacd7ecc9ef1cece9b4e4162685c51b79638bf              888 main/binary-arm64/Packages.gz
+ 351ce414b66c139a9cc148b4fcb1f2f305320e81             7389 main/binary-amd64/Packages
+ f7e52c05af19cfe98eee2c825c06b41c52ccd76c             1371 main/binary-amd64/Packages.gz
+ 6287beac097889fa5783e7707af38005a4540302             3209 main/binary-arm64/Packages
+ 0639c108dec31bcfee5161ba7bcd4160e190eab2              887 main/binary-arm64/Packages.gz
 SHA256:
- 4b11e2ba8e4071d178112b2717f8f6609edad95e71dc8d5824cec5834c1d15cd             7389 main/binary-amd64/Packages
- 012a98117d6cd209b6a2ae9457a1c5963b72ed6458f08d9b784e1e52266924c8             1348 main/binary-amd64/Packages.gz
- 453bd0f7e9a8d9d5c9ba3f1ea160a6e6a4a7f64a179d0e256cf5d55b432909c8             3209 main/binary-arm64/Packages
- cd34eff7e6da703b316be4d676f75949f56cc53b97c6d70b4a9e3a72fc972bff              888 main/binary-arm64/Packages.gz
+ fe22cc569a9db651972e26d4ef37f540b702f889e986ccada12f8a9a6eb29bfb             7389 main/binary-amd64/Packages
+ 462b8e49081d04146f4100c2ff7b08e68dcfc53ea436d06c7388ac4a3842bd7e             1371 main/binary-amd64/Packages.gz
+ 5502979c4fd84ba1e12b143f22c3de2323594092484988f345f3d214373e8e5d             3209 main/binary-arm64/Packages
+ c2ea0bb45fe6518bc66d5b6fc17bfcd1589a417207ce8084fda934dd65c6ba87              887 main/binary-arm64/Packages.gz
 SHA512:
- 5ac5c0dfcd2934f2ecddd0db2dcb67ac446555d7497a006a929683029642ca898e476bc7be0c08149fe4738450ded8e23adbef3f1ea9cb7d3329a42ea2fce1ee             7389 main/binary-amd64/Packages
- 8635316f7fced4efb5658569fbefe314d1ba671a8ea34f14482b5bf357f4adcb0339568780b711c626e3f81cdab18e6b14ad8d08e3ee2dbfa06b5aa9d2539f9f             1348 main/binary-amd64/Packages.gz
- ec82abcc08f68bc1b9bd8b42c328ac9f1e42c6a6e13e4645bc1e95e9bfeb9ee1100bd859c1a6c1cc04975b81522b9529cc64cbbff0294db892d10c35006ed16d             3209 main/binary-arm64/Packages
- d2d7d4061a08de8a19c75b8ee2a7bb7cbd133d3d18d7063f530f15af36459697ca826dad106c390e2c48a7027ee9c9eb912ec21013f735145f47666bda943faf              888 main/binary-arm64/Packages.gz
+ 2a3de41c1017d1ccffe5706b4ddea4d91cc355f3f18fd1b0d786a39cedb109ed96dd5e143afdf326303e81b15e69f6202301d6b1ad0cb460af6ed10a0beefe1d             7389 main/binary-amd64/Packages
+ a5a8bc0c2e371a52ac1d00043dc3393adff7a6dd5096a1045b00c857da7b6fbfa09b3190a0cebac54b3854b93bb6de29dd6582c66ac7494a47c0bfbe6f925b59             1371 main/binary-amd64/Packages.gz
+ 194a66bd4dbbfe58bf8eca26e64ad93958136bf5f5056d1e30566196984709f866163753d138f9d59c1f94572a5a97798b37834e905de234e894a4f7ad055539             3209 main/binary-arm64/Packages
+ 7a7eec3bc35a065f18a45cc59bc3083f905d0c7c5d208ddd19dbf86760dd7722e5926cacadf316a983073628022ffca573db165ea156cc04710b44ddd8aab6f1              887 main/binary-arm64/Packages.gz
