@@ -1,17 +1,17 @@
 Package: helium-bin
-Version: 0.22.2.1-1
+Version: 0.22.7.1-1
 Section: web
 Priority: optional
 Architecture: arm64
-Installed-Size: 427607
+Installed-Size: 400009
 Maintainer: imput <helium@imput.net>
 Description: Private, fast, and honest web browser
  Private, fast, and honest web browser based on Chromium
 Homepage: https://github.com/imputnet/helium-linux
 Recommends: ca-certificates,xdg-utils,fonts-liberation,libvulkan1
 Provides: www-browser
-Filename: pool/main/h/helium-bin/helium-bin_0.22.2.1-1_arm64.deb
-Size: 125948044
-MD5sum: a11bb7e8d8f9333bafe78ef9728d575f
-SHA1: 239a514fdcf5c4940f6912b35326cd8d281fecb2
-SHA256: da79e5a08962f95bf591ef4e7bc162cb9da38cfd8442dc3d50982d24fd9be196
+Filename: pool/main/h/helium-bin/helium-bin_0.22.7.1-1_arm64.deb
+Size: 123216884
+MD5sum: 04642ef46bbccdcd84b60428a3610c16
+SHA1: a44843a063b7dbaa77cd2dda40252eea23d8befe
+SHA256: 6f1da533da7b4cc463929152f69e702177c57ecd7978767b0a561b15c7cb7261
