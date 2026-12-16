@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Wed, 16 Dec 2026 12:09:36 +0000
+Date: Wed, 16 Dec 2026 18:08:24 +0000
 Description: Unofficial APT repository for Helium on Debian/Ubuntu
 Label: Helium Linux
 Origin: helium-linux-repo
 Suite: stable
 MD5Sum:
- 448f35ef15c464d9191bcec5e690d6af             7389 main/binary-amd64/Packages
- c6ae47f1c2cbb33b46819aa71c53e679             1379 main/binary-amd64/Packages.gz
- aac40409e95186d26df4f1f8a7a40c6b             3209 main/binary-arm64/Packages
- 3c0fd9434034d830686e6a57469ec44d              899 main/binary-arm64/Packages.gz
+ 3ce51ad9181337c41ca0ee6b43e106ac             7389 main/binary-amd64/Packages
+ fd8bba75004c0bfa9e3761229a2dd92a             1383 main/binary-amd64/Packages.gz
+ 77f59ca32ccabde9a12da0f1f33d00d7             3209 main/binary-arm64/Packages
+ 97d7613321e2c94a12de27398e7353f7              902 main/binary-arm64/Packages.gz
 SHA1:
- 9cd7a8af659c601fee65a32b83745301255dbb89             7389 main/binary-amd64/Packages
- 0f8dceba0e909fb1c3f3adb903c3d4f7fc59ae9b             1379 main/binary-amd64/Packages.gz
- f59918ad1c255f90ba5996a17a2892aec41631c5             3209 main/binary-arm64/Packages
- 151bd7f176758203ae07ffd544da7a9d64d67b83              899 main/binary-arm64/Packages.gz
+ 0bb14f5a9c58fc94955fb76af24e7a10327abd82             7389 main/binary-amd64/Packages
+ f25b23a5289836cd9d1ce89a21f42e30daa6bee2             1383 main/binary-amd64/Packages.gz
+ 1146b6efe2b68eab8011bb6e2eea80b4dcd9794a             3209 main/binary-arm64/Packages
+ 2ecb60bb0a4c15ad1e4109b1a84690800b1125b8              902 main/binary-arm64/Packages.gz
 SHA256:
- a9dd062301bbf340754233078c1e107f4692e89c76b9d09ad3a08183787ea7ca             7389 main/binary-amd64/Packages
- 50138f1701524a8c1ffa46e5063dd627be31c716e02aabaf3c5390597971f4a6             1379 main/binary-amd64/Packages.gz
- e600a200cfb130a829810674d7cb998d41913119fdda985283eb4154d67106a2             3209 main/binary-arm64/Packages
- b56e53c23e25f2e0c3155b8afd89c113fd7b91bca9569cafce96a7b55e0ec57a              899 main/binary-arm64/Packages.gz
+ e665b87d3a6c21bafeaa6796752880160d885d95cd98fc427dfd46eb2085a6de             7389 main/binary-amd64/Packages
+ 3e3ea5f88c003a763f0c6d96c3f28350c43cbcb0a498308f3a4d86fa4482fdbd             1383 main/binary-amd64/Packages.gz
+ d808a20eb95684c8b7beb4828927a8a2f46c8c6b514baed6a75fbd97b2aec55d             3209 main/binary-arm64/Packages
+ 956ae2b19b513d47fe1198304ee253806bab5304bfd9a458daf263a8881a5149              902 main/binary-arm64/Packages.gz
 SHA512:
- 91180d39738121ad9a53c57ff0b237bd3dbd14394cc563f55cf2c8e32fb4afab962bb998d474a18b4729073eb98ccbf9db132b22f6749f87cd4600be8a2d385c             7389 main/binary-amd64/Packages
- b114a20adff903df217f920cb2d0286776b45ace754027cbc3249a406a336eea323fb7904dba188ff6f073d93cbbb6c0223d22e6f636ec6165c8181b65b74d10             1379 main/binary-amd64/Packages.gz
- cfa5a9b78b27fb24969de95fb2f4540d34102373e3bf252e5b7e61508fdaa03a49cc41253680ab54deac95943377185f8c30641fe5dc66bba318bbda85500d4b             3209 main/binary-arm64/Packages
- 0afaa15fbf78e6056ce8321857b1b4e49ab0ceeee9008a52c48b84a59123089a5bb6daa41bd664d66930dc522ac659690d656693f80b63992980d727f31cb57c              899 main/binary-arm64/Packages.gz
+ 912d0d238d83b2acbed3e678ec7325635cb5c5cb8bb7528a45418962058a189b9badabf17adede1596a49a6fc04d4ae33ce68e4a15992cfc16e8cd2b8c2a585e             7389 main/binary-amd64/Packages
+ 3b632d6e2f0f8e427002fd31ce18c14cac68df1ed07f0732ee3453e047a1649d7ea9d23ed132cab5c780d7e45e30cb9b0846548e4623a1c9e8cea8e96761a268             1383 main/binary-amd64/Packages.gz
+ 24b4d61bf14d24338f9c8ad26674b00c47c30bb5a4bc6ce8fed91ab2e137eeeb0d289b2ce8b0739cf01ad288d271ba27d69cce994e9d4bc5a16ba53930dd5235             3209 main/binary-arm64/Packages
+ fda0a168d18cc350be9e5d4827d9ccb79f76bf32836335eaa38d9d069ff6a20cdbae9639bf21fa8c6baf6335ab84de85a563b7166966b07961b65d739bbc161c              902 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQR2OU9VKgeauHqlcxGGdS8zSia6MAUCayJ/gAAKCRCGdS8zSia6
-MM4KAPwJ1cy4eW6MYYXUUpjE3Lv/IT5TCsyc7eln01yCqf9UJAEAhRXSK5FS+Gdt
-zgwQlrnMxpccGQTuFUcPVyG1j16e3QI=
-=9K2t
+iHUEARYKAB0WIQR2OU9VKgeauHqlcxGGdS8zSia6MAUCayLTmAAKCRCGdS8zSia6
+MG4hAP90F9bSEtSxlknkQjU/35jNG4x8ANF1g3NT4DXZusRGWAEAkS/Dr2wA9TFQ
+jRcgWduedWqJjNS8ijsC1r3msv7GvQE=
+=BEB5
 -----END PGP SIGNATURE-----
