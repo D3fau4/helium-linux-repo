@@ -1,4 +1,22 @@
 Package: helium-bin
+Version: 0.23.4.1-1
+Section: web
+Priority: optional
+Architecture: arm64
+Installed-Size: 400305
+Maintainer: imput <helium@imput.net>
+Description: Private, fast, and honest web browser
+ Private, fast, and honest web browser based on Chromium
+Homepage: https://github.com/imputnet/helium-linux
+Recommends: ca-certificates,xdg-utils,fonts-liberation,libvulkan1
+Provides: www-browser
+Filename: pool/main/h/helium-bin/helium-bin_0.23.4.1-1_arm64.deb
+Size: 122072108
+MD5sum: c84bb015eae4d1941110fdc1438b15fe
+SHA1: 79a9ae028a1eb7e387f6a68591b454411f5fb3d8
+SHA256: 40527e72c29ba5f4e4e2612a8dc1fd83d8822d14a25696946e839bfacaa91552
+
+Package: helium-bin
 Version: 0.23.3.1-1
 Section: web
 Priority: optional
@@ -69,21 +87,3 @@ Size: 123216884
 MD5sum: 04642ef46bbccdcd84b60428a3610c16
 SHA1: a44843a063b7dbaa77cd2dda40252eea23d8befe
 SHA256: 6f1da533da7b4cc463929152f69e702177c57ecd7978767b0a561b15c7cb7261
-
-Package: helium-bin
-Version: 0.22.6.1-1
-Section: web
-Priority: optional
-Architecture: arm64
-Installed-Size: 428004
-Maintainer: imput <helium@imput.net>
-Description: Private, fast, and honest web browser
- Private, fast, and honest web browser based on Chromium
-Homepage: https://github.com/imputnet/helium-linux
-Recommends: ca-certificates,xdg-utils,fonts-liberation,libvulkan1
-Provides: www-browser
-Filename: pool/main/h/helium-bin/helium-bin_0.22.6.1-1_arm64.deb
-Size: 126131652
-MD5sum: abc87c3071d0b066ca951ffc08481bf6
-SHA1: c47ae097e58eb15c4b3766f5fe7eb156891e74b1
-SHA256: 2a5bf01b8f3c63adaa061b99e2a48a30052fe52e23767229185a23114985e455
