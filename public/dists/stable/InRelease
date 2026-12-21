@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Mon, 21 Dec 2026 06:15:58 +0000
+Date: Mon, 21 Dec 2026 12:10:13 +0000
 Description: Unofficial APT repository for Helium on Debian/Ubuntu
 Label: Helium Linux
 Origin: helium-linux-repo
@@ -31,8 +31,8 @@ SHA512:
  33f32e92adc9f60c901b0618435082fb2068a135aa884bcd7445e6f97338cecbf6fdb3c26ef12ad734c64bbe003c1b33b99bf7f3f15a7d9723782c6f7ab839f3              901 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQR2OU9VKgeauHqlcxGGdS8zSia6MAUCayjEHgAKCRCGdS8zSia6
-MNVJAQDtd2NSt37SHsgZT3H8b34/Kp+FogdsVCV1X8E41i69lAD8Dj5nKixv8WRA
-RsVTPcjr1TC57OlxFBjJTRzs0TZR2AA=
-=ZEEI
+iHUEARYKAB0WIQR2OU9VKgeauHqlcxGGdS8zSia6MAUCaykXJQAKCRCGdS8zSia6
+MJRCAQDQqqvOw/FrVHbHPIRZUZdVnSCozXGg4I7Z+OrVHqtP6AD/emIMNdj+Udc6
+KOAA2VHdeu7HdodSKtI50V92scWsBAo=
+=WDyd
 -----END PGP SIGNATURE-----
